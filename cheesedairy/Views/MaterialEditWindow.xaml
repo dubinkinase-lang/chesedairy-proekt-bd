@@ -1,0 +1,30 @@
+﻿<Window x:Class="cheesedairy.Views.MaterialEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование материала" Height="450" Width="400"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="TitleText" FontSize="18" FontWeight="Bold" Margin="0,0,0,20" HorizontalAlignment="Center"/>
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Название материала:"/>
+            <TextBox x:Name="txtName" Margin="0,5,0,15"/>
+            <TextBlock Text="Единица измерения:"/>
+            <TextBox x:Name="txtUnit" Margin="0,5,0,15"/>
+            <TextBlock Text="Срок хранения (дней):"/>
+            <TextBox x:Name="txtShelfLife" Margin="0,5,0,15"/>
+            <TextBlock Text="Текущий остаток:"/>
+            <TextBox x:Name="txtCurrentStock" Margin="0,5,0,15"/>
+            <TextBlock Text="Минимальный запас:"/>
+            <TextBox x:Name="txtMinStock" Margin="0,5,0,15"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button x:Name="SaveButton" Content="Сохранить" Width="100" Height="35" Margin="0,0,10,0" Background="#4CAF50" Foreground="White" Click="Save_Click"/>
+            <Button Content="Отмена" Width="100" Height="35" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
